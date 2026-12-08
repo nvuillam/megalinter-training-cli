@@ -11,6 +11,15 @@
   ],
   "language": "en",
   "noConfigSearch": true,
-  "words": ["megalinter", "oxsecurity"],
+  "words": [
+    "artipacked",
+    "Kwame",
+    "megalinter",
+    "octo",
+    "oxsecurity",
+    "stefanzweifel",
+    "venv",
+    "zizmor"
+  ],
   "version": "0.2"
 }
